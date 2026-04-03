@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Web Portofolio - Next.js + Tailwind
 
 Website portofolio satu halaman menggunakan Next.js (App Router), TypeScript, dan Tailwind CSS.
@@ -33,3 +34,7 @@ npm run start
 - Ubah nama, deskripsi, dan kontak di file `app/page.tsx`.
 - Ubah judul SEO di file `app/layout.tsx`.
 - Ubah warna tema di file `tailwind.config.ts`.
+=======
+# porto
+ini web porto
+>>>>>>> 5a7d596996d0bdcda022899b7aadcba1fac7bfa9
